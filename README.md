@@ -33,6 +33,9 @@ BeautyProof is revolutionizing the beauty industry by bringing transparency and 
 6. **About/Tech** - zkTLS and blockchain technology explanation
 7. **Register** - Waitlist signup and contact forms
 
+## 🚀 Live Demo
+[https://beautyproof.vercel.app](https://beautyproof.vercel.app)
+
 ## 🚀 Getting Started
 
 ### Prerequisites
