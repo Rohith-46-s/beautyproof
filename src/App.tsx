@@ -1,0 +1,31 @@
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout';
+import Home from './pages/Home';
+import HowItWorks from './pages/HowItWorks';
+import Marketplace from './pages/Marketplace';
+import Community from './pages/Community';
+import ProgressTracker from './pages/ProgressTracker';
+import About from './pages/About';
+import Register from './pages/Register';
+import './index.css';
+
+const App: React.FC = () => {
+  return (
+    <Router>
+      <Layout>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/how-it-works" element={<HowItWorks />} />
+          <Route path="/marketplace" element={<Marketplace />} />
+          <Route path="/community" element={<Community />} />
+          <Route path="/progress" element={<ProgressTracker />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/register" element={<Register />} />
+        </Routes>
+      </Layout>
+    </Router>
+  );
+};
+
+export default App;
